@@ -1,5 +1,6 @@
 import { useState } from "react";
-import Nav from "./nav";
+import Nav from "./Nav";
+
 export default function Header({ getKeywords }) {
     const [active, setActive] = useState(false);
     const [keywords, setKeywords] = useState('');
